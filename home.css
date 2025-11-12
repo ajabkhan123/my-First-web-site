@@ -1,0 +1,31 @@
+.id{
+    height: 200px;
+    font-weight: bold;
+    font-size: 30px;
+    color: brown;
+    text-align: center;
+
+}
+p{
+    font-size: 30px;
+    text-align: center;
+    
+}
+a{
+    font-size: 30px;
+    text-align: center;
+
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 5px;
+    border: 2px solid blue;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    font-weight: bold;
+    
+    color: blue;
+    text-decoration: none;
+
+}
